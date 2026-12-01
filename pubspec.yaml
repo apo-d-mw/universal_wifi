@@ -1,0 +1,34 @@
+name: universal_wifi
+description: Scan for and join WPA/WPA2-PSK Wi-Fi networks on Android, iOS and Windows with one API. On iOS, networks are found through devices that announce their SSID over BLE.
+version: 0.1.0
+repository: https://github.com/apo-d-mw/universal_wifi
+issue_tracker: https://github.com/apo-d-mw/universal_wifi/issues
+
+environment:
+  sdk: ^3.13.0
+  flutter: '>=3.47.2'
+
+platforms:
+  android:
+  ios:
+  windows:
+
+dependencies:
+  clock: ^1.1.3
+  ffi: ^2.2.0
+  flutter:
+    sdk: flutter
+  network_info_plus: ^8.2.1
+  permission_handler: ^12.0.3
+  universal_ble: ^2.3.0
+  wifi_iot: ^0.4.0
+  wifi_scan: ^0.5.0
+  win32: ^6.4.0
+
+dev_dependencies:
+  fake_async: ^1.3.3
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+  xml: ^6.6.1

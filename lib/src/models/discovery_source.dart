@@ -1,0 +1,1 @@
+enum DiscoverySource { wifiScan, ble }
